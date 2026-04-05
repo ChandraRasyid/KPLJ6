@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Jurnal\\Week6\\modul6_103082400003\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D96D753F-5E36-4B50-93CB-2CF31016CC77}|modul6_103082400003\\modul6_103082400003.csproj|c:\\users\\asus\\onedrive - telkom university\\documents\\kuliah semester 4\\konstruksi perangkat lunak\\praktikum\\code\\jurnal\\week6\\modul6_103082400003\\modul6_103082400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D96D753F-5E36-4B50-93CB-2CF31016CC77}|modul6_103082400003\\modul6_103082400003.csproj|solutionrelative:modul6_103082400003\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Jurnal\\Week6\\modul6_103082400003\\modul6_103082400003\\Program.cs",
+              "RelativeDocumentMoniker": "modul6_103082400003\\Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive - Telkom University\\Documents\\Kuliah Semester 4\\Konstruksi Perangkat Lunak\\Praktikum\\Code\\Jurnal\\Week6\\modul6_103082400003\\modul6_103082400003\\Program.cs",
+              "RelativeToolTip": "modul6_103082400003\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T18:21:20.591Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
